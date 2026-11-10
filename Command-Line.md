@@ -1,0 +1,107 @@
+# Command line
+
+`geas` works with the same tasks as the app. See
+[Installation](Installation#the-command-line-tool) to get it, then run
+`geas setup`.
+
+Every command syncs with GitHub first and pushes what it changed. Add
+`--offline` to any command to work on the local copy only; the next sync
+sends the changes. `geas <command> --help` shows each command's options.
+
+## Task ids
+
+`geas ls` shows a short id for each task, the end of its full id (like
+`S13H`). Anywhere a command takes an `<id>`, any unique ending of the full
+id works.
+
+## Setup
+
+| Command | |
+|---|---|
+| `geas setup` | Guided setup: this device, the tasks repo, a token. Run it again to replace a token. See [Setting up](Setting-Up). |
+| `geas init <owner/repo> [--device <name>]` | For scripts: connect with the token in `GEAS_TOKEN` (or a stored one). |
+
+## Tasks
+
+```sh
+geas add "Order 1N914s" -l pedals -t tayda -t parts -d "fri 5pm" -p high
+geas ls                     # open tasks: Overdue, Today, Upcoming, No date
+geas ls --today             # overdue and due today (--week, --overdue too)
+geas ls -l pedals -t tayda  # one list, one tag
+geas ls --done              # completed, newest first
+geas show S13H
+geas done S13H 7KQ2         # --undo to reopen
+geas edit S13H              # the task file in $VISUAL or $EDITOR
+geas rm S13H
+```
+
+- **`-d` due dates:** `today`, `tomorrow` (or `tom`), a weekday (`fri` is
+  the next Friday), or `2026-11-14`, optionally followed by a time:
+  `17:00`, `5pm`, `5:30am`. A time alone means today.
+- **`-p` priority:** `high`, `medium`, `low`, `none`, or `h`, `m`, `l`,
+  `n`.
+- **`-t` tags:** repeat it, or separate with commas. A leading `#` is fine.
+- **`-l` list:** a list's id or name, in any case.
+- **`geas edit`** opens the Markdown file. If what you save doesn't parse,
+  it offers to edit again.
+
+## Lists and tags
+
+```sh
+geas lists                          # lists with their open-task counts
+geas lists add Bass builds --color "#7E57C2"
+geas lists rename bass-builds Bass
+geas lists rm bass-builds           # its tasks move to the Inbox
+geas tags                           # tags on open tasks, with counts
+```
+
+## Matrix
+
+```sh
+geas matrix                    # Do, Schedule, Delegate, Drop
+geas matrix -t pedals --no-undated
+```
+
+See [Eisenhower matrix](Eisenhower-Matrix).
+
+## Orders and packages
+
+```sh
+geas order S13H --vendor Tayda --number TE-1234567 --url https://…
+geas order S13H --status out-for-delivery
+geas order S13H                        # show the order
+geas order S13H --number ""            # an empty value clears a field
+geas order S13H --remove               # stop tracking the order
+
+geas track S13H 9400111899223397846185 --eta fri
+geas track S13H 1Z999AA10123456784 --carrier ups --status delivered
+geas track S13H 1Z999AA10123456784 --remove
+
+geas orders                            # open orders by status, with links
+geas orders --all                      # delivered and returned too
+```
+
+- **Order status:** `ordered`, `shipped`, `out-for-delivery`, `delivered`,
+  `problem`, `returned`.
+- **Package status:** `in-transit`, `out-for-delivery`, `delivered`,
+  `problem`, `returned`.
+- **Carrier:** detected from the number; override with `usps`, `ups`,
+  `fedex`, `dhl` or `other`.
+- `geas track` starts an order if the task has none; the first package
+  marks an order at *ordered* as *shipped*.
+
+See [Orders and packages](Orders-and-Packages).
+
+## Sync
+
+```sh
+geas sync      # pull, merge and push now
+```
+
+## Where things are
+
+- **Settings:** `~/.config/geas/config.yaml` (or `$XDG_CONFIG_HOME/geas`).
+- **Local copy of your tasks:** `~/.local/share/geas/<owner>/<repo>`
+  (or `$XDG_DATA_HOME/geas`).
+- **Token:** the macOS Keychain, or the Secret Service via `secret-tool`
+  on Linux. `GEAS_TOKEN` in the environment overrides it.

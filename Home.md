@@ -1,1 +1,49 @@
-Welcome to the geas wiki!
+# <img src="images/icon.png" width="48" align="absmiddle"> Geas
+
+Geas is a personal task manager in the spirit of TickTick. There is no Geas
+server and no Geas account: your tasks are plain Markdown files in a
+**private GitHub repository you own**, and every device syncs with it
+through GitHub's API.
+
+**Platforms:** Android, macOS (Apple silicon) and Linux (x86-64), plus a
+`geas` command-line tool for macOS and Linux.
+
+> In Irish myth, a *geas* is a binding obligation: something you must do,
+> or must never do, with ruin following if you break it.
+
+## What it does
+
+- **Tasks** with lists, tags, due dates (with an optional time),
+  priorities, checklists and notes. Inbox, Today and Next 7 days views.
+- **An Eisenhower matrix**: Do, Schedule, Delegate and Drop. Drag a task
+  to another quadrant to change its priority.
+- **Due-date warnings**: tasks due within two days are bold amber, overdue
+  ones red, everywhere.
+- **Order and package tracking**: vendor, order number and status on a
+  task, packages with their carrier and a link to its tracking page, and
+  packages arriving today in Today.
+- **Sync with a real merge**: edits on two devices combine field by field.
+  When both change the same thing, the newer change wins and the other is
+  set aside for you to look at.
+
+## Start here
+
+1. [Installation](Installation): Android, macOS, Linux and the CLI
+2. [Setting up](Setting-Up): your tasks repo, a token for each device
+3. [Tasks and lists](Tasks-and-Lists): adding, editing, lists and tags
+4. [Eisenhower matrix](Eisenhower-Matrix)
+5. [Orders and packages](Orders-and-Packages)
+6. [Sync and conflicts](Sync-and-Conflicts)
+7. [Command line](Command-Line): every `geas` command
+8. [The data repo](Data-Repo): the files, editing them by hand, settings
+9. [Troubleshooting](Troubleshooting)
+10. [Building from source](Building-from-Source)
+
+## Downloads
+
+Builds are on the [Releases page](https://github.com/drlholloway/geas/releases).
+Each release's notes are also in the
+[changelog](https://github.com/drlholloway/geas/blob/main/CHANGELOG.md).
+
+- **0.1.0** is the first release: the app on Android, macOS and Linux, and
+  the CLI.
