@@ -11,6 +11,9 @@ through GitHub's API.
 > In Irish myth, a *geas* is a binding obligation: something you must do,
 > or must never do, with ruin following if you break it.
 
+<img src="images/inbox.png" alt="The Inbox on a Mac, with the sidebar of views, lists and tags" width="620">
+<img src="images/phone-inbox.png" alt="The Inbox on a phone" width="170">
+
 ## What it does
 
 - **Tasks** with lists, tags, due dates (with an optional time),

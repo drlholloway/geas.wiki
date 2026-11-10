@@ -13,6 +13,8 @@
 On a phone (or a window narrower than 720 px) the sidebar is in the menu
 at the top left.
 
+<img src="images/phone-drawer.png" alt="The sidebar open as a menu on a phone" width="220">
+
 The foot of the sidebar shows how the last sync went, a **Sync now**
 button and **Settings**.
 
@@ -33,9 +35,13 @@ checklist progress and any order. A task due within two days has a bold
 amber title; an overdue one is red. (The two days can be changed; see
 [The data repo](Data-Repo#settings).)
 
+<img src="images/today.png" alt="Today: an overdue task in red, tasks due today in amber, and a package arriving" width="800">
+
 ## Editing a task
 
 Tap a task to open its sheet. Everything saves as you change it.
+
+<img src="images/task-sheet.png" alt="A task sheet with list, due date, priority and tag chips, a checklist and notes" width="800">
 
 - **Title:** edit it in place.
 - **List** and **priority:** tap the chip and pick from the menu.
@@ -59,6 +65,8 @@ Tap a task to open its sheet. Everything saves as you change it.
 - **Edit or delete:** open the list and use the ⋮ menu at the top right.
   Deleting moves its tasks to the Inbox. The Inbox can be renamed or
   recolored but not deleted.
+
+<img src="images/new-list.png" alt="The New list dialog with a name and a row of colors" width="390"> <img src="images/list-menu.png" alt="A list's menu with Edit list and Delete list" width="390">
 
 ## Tags
 

@@ -13,6 +13,8 @@ quadrant is one priority:
 Due dates don't move tasks between quadrants, but a task close to its due
 date is bold amber and an overdue one is red, so urgency still shows.
 
+<img src="images/matrix-grid.png" alt="The matrix with all four quadrants on one screen" width="800">
+
 ## Moving a task
 
 Drag it to another quadrant to set its priority. On a phone, press and
@@ -29,6 +31,9 @@ The switch at the top right picks:
 
 It starts with the grid on a wide window and tabs on a narrow one, and
 remembers your choice until you quit.
+
+<img src="images/matrix-columns.png" alt="The matrix one quadrant at a time, with tabs and counts" width="620">
+<img src="images/phone-matrix.png" alt="The four-box matrix on a phone" width="170">
 
 ## Filters
 

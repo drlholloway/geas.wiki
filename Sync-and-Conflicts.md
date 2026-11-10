@@ -31,6 +31,8 @@ version from the last sync and with what's on GitHub:
 
 ## The Conflicts view
 
+<img src="images/sync-conflict.png" alt="The sidebar foot saying Sync kept one side of 1 conflict. Review" width="640">
+
 When sync sets something aside, the foot of the sidebar says *Sync kept
 one side of 1 conflict. Review* (also in Settings). The Conflicts view
 shows, for each one:
@@ -45,6 +47,8 @@ Then choose:
 - **Keep this:** what sync kept stays; the conflict is dismissed.
 - **Use set-aside version:** the other version becomes current (and syncs).
   For an edit that won over a deletion, this is **Delete it after all**.
+
+<img src="images/conflicts.png" alt="The Conflicts view: both changed the title, with the Now and Set aside values and the three buttons" width="800">
 
 The CLI reports conflicts as it syncs; the set-aside versions are saved in
 `conflicts.json` in the local copy.

@@ -12,6 +12,8 @@ page rather than looking packages up.
   called *Order from Tayda*. The task goes in the Inbox and opens.
 - **On an existing task:** open it and choose **Track an order**.
 
+<img src="images/new-order.png" alt="The New order dialog: what's coming, vendor, order number and tracking number" width="800">
+
 ## In the task sheet
 
 - **Status:** Ordered, Shipped, Out for delivery, Delivered, Problem or
@@ -36,12 +38,16 @@ page rather than looking packages up.
 When you set an open task's order to **Delivered**, Geas offers **Mark
 done** to finish the task too.
 
+<img src="images/order-sheet.png" alt="A task sheet tracking an order: status Shipped, vendor, order number, and a USPS package arriving today" width="800">
+
 ## The Orders view
 
 **Orders** in the sidebar (with a count of open orders) groups tasks by
 status: Ordered, Shipped, Out for delivery and Problem, then Delivered and
 Returned collapsed. Each shows the vendor and order number, and each
 package its carrier, tracking number, ETA and a tracking-page button.
+
+<img src="images/orders.png" alt="The Orders view grouped into Ordered, Shipped and a collapsed Delivered" width="800">
 
 ## Elsewhere
 

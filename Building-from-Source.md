@@ -14,6 +14,7 @@ just test         # core, CLI and app tests
 just cli          # the CLI, as build/geas
 just run-macos    # or run-android, run-linux
 just icons        # redraw the icon and regenerate the platform icon sets
+just screenshots  # redraw the wiki screenshots, from sample data
 ```
 
 ## Layout

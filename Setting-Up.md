@@ -3,6 +3,8 @@
 Geas needs three things, and the first run of the app (or `geas setup` in
 a terminal) walks you through them.
 
+<img src="images/setup.png" alt="The setup screen: device name, the data repo with a Create it on GitHub button, and the token step" width="560">
+
 ## 1. This device
 
 A name for the device, like `mac` or `phone`. It appears in sync commit
@@ -68,9 +70,14 @@ so you can revoke one without touching the others.
 Two weeks before a token expires, Geas warns you: at the foot of the
 app's sidebar, and on every CLI command. To replace it:
 
+<img src="images/token-warning.png" alt="The sidebar foot warning that the token expires in 9 days, with a Replace link" width="640">
+
+
 - **App:** Settings → GitHub token → **Replace**. Only the token step runs.
 - **CLI:** run `geas setup` again; it offers to keep a working token or
   make a new one.
+
+<img src="images/settings.png" alt="Settings: data repo, this device, last sync, the GitHub token with Replace, and Disconnect" width="640">
 
 Then delete the old token at
 [github.com/settings/personal-access-tokens](https://github.com/settings/personal-access-tokens).
