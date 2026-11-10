@@ -22,6 +22,8 @@ through GitHub's API.
   to another quadrant to change its priority.
 - **Due-date warnings**: tasks due within two days are bold amber, overdue
   ones red, everywhere.
+- **A home-screen widget on Android** with the four quadrants: tick tasks
+  off without opening the app.
 - **Order and package tracking**: vendor, order number and status on a
   task, packages with their carrier and a link to its tracking page, and
   packages arriving today in Today.

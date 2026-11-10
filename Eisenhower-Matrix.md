@@ -43,6 +43,27 @@ Above the quadrants:
 - **Tag:** only tasks with that tag.
 - **Undated:** turn off to leave out tasks with no due date.
 
+## On your Android home screen
+
+Geas has a home-screen widget with the four quadrants. Long-press an empty
+spot on the home screen, choose **Widgets**, find **Geas** and add
+**Eisenhower matrix**. Resize it as you like; each quadrant scrolls.
+
+<img src="images/android-widget.png" alt="The matrix widget on an Android home screen: Do, Schedule, Delegate and Drop with their tasks and due dates" width="400"> <img src="images/android-widget-dark.png" alt="The same widget in dark mode" width="400">
+
+- **Tick a checkbox** to finish the task. It disappears at once, and Geas
+  finishes it and syncs in the background, even if the app isn't open.
+  Offline, it goes out with the next sync.
+- **Tap a task** to open it in Geas, or **a quadrant's title** to open
+  the Matrix.
+- Due-soon tasks are bold amber and overdue ones red, as in the app. The
+  widget redraws every half hour, so the colors and labels like *Today*
+  stay right even on days you don't open Geas.
+
+The widget updates whenever Geas has synced. Changes from your other
+devices show up once Geas next syncs on this phone; it doesn't sync in the
+background on its own yet.
+
 ## In the terminal
 
 `geas matrix` prints the same four quadrants; see

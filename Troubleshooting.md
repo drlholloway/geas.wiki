@@ -29,6 +29,12 @@ The build isn't notarized. Open **System Settings → Privacy & Security**
 and click **Open Anyway** (once). For the CLI binary, run
 `xattr -d com.apple.quarantine /path/to/geas`.
 
+## The Android widget is gray
+
+Android disables an app's widgets after **Force stop** (in the app's
+settings) until you open the app again. Open Geas once and the widget comes
+back.
+
 ## Linux: the token can't be stored
 
 Geas keeps the token in the Secret Service. Install libsecret and a
