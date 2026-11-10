@@ -52,3 +52,14 @@ Each release's notes are also in the
 
 - **0.1.0** is the first release: the app on Android, macOS and Linux, and
   the CLI.
+
+## Support
+
+In the app, **Settings → About** has the version, a link back to this
+wiki, and the source code. Bugs and ideas go in
+[Issues](https://github.com/drlholloway/geas/issues).
+
+Geas is free. If it keeps you on top of things, consider
+[buying me a coffee](https://buymeacoffee.com/drlholloway).
+
+<img src="images/about.png" alt="Settings, About: the Geas version, Help, Buy me a coffee and Source code" width="640">

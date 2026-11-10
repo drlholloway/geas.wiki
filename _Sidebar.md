@@ -12,3 +12,5 @@
 - [Building from source](Building-from-Source)
 
 [Releases](https://github.com/drlholloway/geas/releases) · [Issues](https://github.com/drlholloway/geas/issues)
+
+☕ [Buy me a coffee](https://buymeacoffee.com/drlholloway)
