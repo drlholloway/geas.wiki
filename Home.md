@@ -50,6 +50,8 @@ Builds are on the [Releases page](https://github.com/drlholloway/geas/releases).
 Each release's notes are also in the
 [changelog](https://github.com/drlholloway/geas/blob/main/CHANGELOG.md).
 
+- **0.2.0** adds the Android home-screen widget for the matrix, About in
+  Settings, and a new icon.
 - **0.1.0** is the first release: the app on Android, macOS and Linux, and
   the CLI.
 
