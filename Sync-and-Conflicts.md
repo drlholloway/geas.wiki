@@ -28,6 +28,8 @@ version from the last sync and with what's on GitHub:
   aside.
 - **Edited on one device, deleted on the other:** the edited version is
   kept and flagged.
+- **[Health](Health) logs:** times logged on two devices are all kept,
+  so logging never conflicts.
 
 ## The Conflicts view
 

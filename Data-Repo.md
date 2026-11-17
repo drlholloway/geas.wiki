@@ -9,6 +9,7 @@ geas-data/
   lists/<id>.yaml           a list: id, name, color, order
   tasks/<id>.md             open and recently completed tasks
   archive/<yyyy>/<id>.md    tasks completed more than 30 days ago
+  trackers/<id>.md          a medication or sensor, and every time it was logged
 ```
 
 ## A task file
@@ -30,7 +31,7 @@ order:                         # optional
   status: shipped              # ordered | shipped | out-for-delivery |
                                # delivered | problem | returned
   packages:
-    - carrier: usps            # usps | ups | fedex | dhl | other
+    - carrier: usps            # usps | ups | fedex | dhl | gofo | other
       tracking: "9400111899223397846185"
       eta: 2026-11-14
 ---
@@ -39,6 +40,28 @@ Notes go here as Markdown.
 - [ ] check Tayda stock
 - [x] pick pots
 ```
+
+## A tracker file
+
+Each medication or sensor in [Health](Health) is one file: its settings,
+then a list item for every time it was logged.
+
+```markdown
+---
+id: cgm-sensor
+name: CGM sensor
+kind: sensor                   # med | sensor
+every: 10d                     # optional: 12h, 10d, 2w
+order: 2                       # position in the Health view
+---
+- 2026-10-26T09:05:00-05:00
+- 2026-11-04T09:05:00-06:00 the old one fell off early
+```
+
+Each entry is a local time with its offset from UTC, then an optional
+note. When you add one by hand you can leave out the seconds and the
+offset (`- 2026-11-04 09:05`); a time with no offset is read in the
+device's time zone. Lines that aren't entries are kept as they are.
 
 ## Editing by hand
 

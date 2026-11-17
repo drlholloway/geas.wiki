@@ -27,6 +27,9 @@ through GitHub's API.
 - **Order and package tracking**: vendor, order number and status on a
   task, packages with their carrier and a link to its tracking page, and
   packages arriving today in Today.
+- **Health tracking**: log each medication dose and CGM sensor change
+  with one tap, and see doses a day, days of wear and when the next is
+  due.
 - **Sync with a real merge**: edits on two devices combine field by field.
   When both change the same thing, the newer change wins and the other is
   set aside for you to look at.
@@ -38,11 +41,12 @@ through GitHub's API.
 3. [Tasks and lists](Tasks-and-Lists): adding, editing, lists and tags
 4. [Eisenhower matrix](Eisenhower-Matrix)
 5. [Orders and packages](Orders-and-Packages)
-6. [Sync and conflicts](Sync-and-Conflicts)
-7. [Command line](Command-Line): every `geas` command
-8. [The data repo](Data-Repo): the files, editing them by hand, settings
-9. [Troubleshooting](Troubleshooting)
-10. [Building from source](Building-from-Source)
+6. [Health](Health): medications and sensors
+7. [Sync and conflicts](Sync-and-Conflicts)
+8. [Command line](Command-Line): every `geas` command
+9. [The data repo](Data-Repo): the files, editing them by hand, settings
+10. [Troubleshooting](Troubleshooting)
+11. [Building from source](Building-from-Source)
 
 ## Downloads
 
@@ -50,6 +54,10 @@ Builds are on the [Releases page](https://github.com/drlholloway/geas/releases).
 Each release's notes are also in the
 [changelog](https://github.com/drlholloway/geas/blob/main/CHANGELOG.md).
 
+- **0.3.0** adds the Health view for medications and sensors, and
+  recognizes international postal and YunExpress tracking numbers. Update
+  every device before adding a `YT…` package: 0.2.0 can't read a task
+  that has one.
 - **0.2.0** adds the Android home-screen widget for the matrix, About in
   Settings, and a new icon.
 - **0.1.0** is the first release: the app on Android, macOS and Linux, and

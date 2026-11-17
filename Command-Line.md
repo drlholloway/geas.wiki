@@ -86,11 +86,39 @@ geas orders --all                      # delivered and returned too
 - **Package status:** `in-transit`, `out-for-delivery`, `delivered`,
   `problem`, `returned`.
 - **Carrier:** detected from the number; override with `usps`, `ups`,
-  `fedex`, `dhl` or `other`.
+  `fedex`, `dhl`, `gofo` or `other`.
 - `geas track` starts an order if the task has none; the first package
   marks an order at *ordered* as *shipped*.
 
 See [Orders and packages](Orders-and-Packages).
+
+## Health
+
+```sh
+geas health add Metformin --every 12h
+geas health add "CGM sensor" --kind sensor --every 10d
+
+geas log metformin                     # log a dose now
+geas take met                          # the same; the start of a name is enough
+geas log met --at 8am                  # earlier today
+geas log met --at "yesterday 9pm" --note "with dinner"
+geas log cgm --at "2026-11-04 09:05"
+geas log met --undo                    # remove the latest time
+
+geas health                            # each one: last time and how often
+geas health show met -n 30             # totals and the last 30 times
+geas health move cgm 1                 # put it first
+geas health rm metformin               # asks before deleting a log
+```
+
+- **`--kind`:** `med` (the default) or `sensor`.
+- **`--every`:** how often it's due: `12h`, `10d` or `2w`.
+- **`--at`:** a time today (`8am`, `08:15`), `yesterday` and a time, or
+  `YYYY-MM-DD` and a time. A time that hasn't happened yet is refused.
+- Names match by id or name, ignoring case, or by how either starts if
+  only one matches.
+
+See [Health](Health).
 
 ## Sync
 

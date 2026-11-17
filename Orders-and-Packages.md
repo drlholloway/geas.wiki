@@ -26,9 +26,14 @@ page rather than looking packages up.
   | Carrier | Looks like |
   |---|---|
   | UPS | `1Z` and 16 letters or digits |
-  | USPS | 20–22 digits starting 91–95, or `EC123456789US` |
+  | USPS | 20–22 digits starting 91–95, or an international postal number: two letters, nine digits and a country code, like `EC123456789US` or `LA123456789CN` |
   | FedEx | 12 or 15 digits, or 22 starting 96 |
   | DHL | 10 digits, or `JJD…` |
+  | GOFO | `YT` and 16 digits (YunExpress, which GOFO delivers in the US), or `GFUS…` and `CIUS…` |
+
+  Mail from another country's post is handed to USPS when it arrives,
+  so those numbers open on USPS. A number Geas doesn't recognize is
+  kept as *Other*, with no tracking link.
 
   Adding the first package to an order at *Ordered* marks it *Shipped*.
   Each package has **Add ETA** (a date), a ↗ button for the carrier's
