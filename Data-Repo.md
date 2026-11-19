@@ -7,6 +7,7 @@ search, back up or edit them with anything.
 geas-data/
   geas.yaml                 format: 1
   lists/<id>.yaml           a list: id, name, color, order
+  filters/<id>.yaml         a saved search: id, name, query, order
   tasks/<id>.md             open and recently completed tasks
   archive/<yyyy>/<id>.md    tasks completed more than 30 days ago
   trackers/<id>.md          a medication or sensor, and every time it was logged
@@ -22,6 +23,8 @@ list: inbox
 tags: [tayda, pedals]
 due: 2026-11-12                # or 2026-11-12T09:00-06:00 with a time
 priority: high                 # none | low | medium | high
+repeat: weekly                 # optional: daily | weekdays | weekly |
+                               # monthly | yearly | 2w, 10d, 3m...
 created: 2026-11-08T23:41:02Z
 updated: 2026-11-08T23:41:02Z
 completed: null
@@ -53,15 +56,21 @@ name: CGM sensor
 kind: sensor                   # med | sensor
 every: 10d                     # optional: 12h, 10d, 2w
 order: 2                       # position in the Health view
+unit: mg                       # optional: what doses are measured in
+dose: 500                      # optional: the usual amount
 ---
 - 2026-10-26T09:05:00-05:00
 - 2026-11-04T09:05:00-06:00 the old one fell off early
+- 2026-11-15T08:02:11-06:00 500mg with dinner
 ```
 
 Each entry is a local time with its offset from UTC, then an optional
 note. When you add one by hand you can leave out the seconds and the
 offset (`- 2026-11-04 09:05`); a time with no offset is read in the
 device's time zone. Lines that aren't entries are kept as they are.
+
+With a `unit`, a first word that is a number followed by that unit
+(`500mg`, no space) is the entry's amount; the rest is the note.
 
 ## Editing by hand
 

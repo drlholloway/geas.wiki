@@ -16,7 +16,9 @@ Choose **Track something** (or the **+** button once you have some), then:
   Geas counts how long each one lasted.
 - **Take every / Replace every** (optional): how often it's meant to
   happen, like `12h`, `10d` or `2w`. With this set, Geas shows when the
-  next one is due.
+  next one is due, and can [remind you](Reminders).
+- **Usual dose** and **Unit** (optional, medications): what a dose is,
+  like `500` and `mg`. See [Dose amounts](#dose-amounts).
 
 ## Logging
 
@@ -26,6 +28,22 @@ by mistake.
 
 To log something you forgot to log at the time, open the card and choose
 **Log an earlier time**, then pick the day and the time.
+
+## Dose amounts
+
+Give a medication a **Unit** (one word: `mg`, `units`, `ml`) and a
+**Usual dose**, and each time you log it carries an amount.
+
+- **Take** logs the usual dose.
+- On the medication's own screen, **A different amount** logs another
+  amount this once.
+- The card and the chart then show **how much**, not how many times:
+  *1000 mg today · 857.1 mg a day this week*, and each bar is that day's
+  total.
+- The history shows each entry's amount.
+
+A unit without a usual dose works too: **Take** then logs the time with
+no amount, and **A different amount** logs one.
 
 ## What a card shows
 
@@ -67,6 +85,22 @@ Drag a card by the handle on its left edge to move it. The order syncs to
 your other devices. The handle appears once you track two things.
 
 <img src="images/phone-health.png" alt="The Health view on a phone" width="260">
+
+## On your Android home screen
+
+Geas has a second home-screen widget for Health. Long-press an empty spot
+on the home screen, choose **Widgets**, find **Geas** and add **Health**.
+
+<img src="images/android-health-widget.png" alt="The Health widget: Metformin taken today at 03:30 and next due at 15:30 with a Take button, and a CGM sensor with a Replace button" width="400">
+
+- Each row shows when it was last logged and when it's next due. Once
+  that passes, the line turns amber and reads *Due since …*.
+- **Take** or **Replace** logs it now, with the usual dose if it has one.
+  Geas logs it and syncs in the background, even if the app isn't open.
+- **For two minutes afterward the button reads Undo**, which takes that
+  log back, in case the tap was a slip. An Undo button left on screen
+  after that does nothing but turn back into Take.
+- Tap a row, or the title, to open Health in Geas.
 
 ## Sync
 

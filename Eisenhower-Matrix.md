@@ -60,9 +60,10 @@ spot on the home screen, choose **Widgets**, find **Geas** and add
   widget redraws every half hour, so the colors and labels like *Today*
   stay right even on days you don't open Geas.
 
-The widget updates whenever Geas has synced. Changes from your other
-devices show up once Geas next syncs on this phone; it doesn't sync in the
-background on its own yet.
+The widget updates whenever Geas has synced, and Geas syncs in the
+background about every half hour, so changes from your other devices show
+up without opening it. See
+[Sync and conflicts](Sync-and-Conflicts#when-the-app-syncs).
 
 ## In the terminal
 

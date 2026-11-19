@@ -28,8 +28,15 @@ through GitHub's API.
   task, packages with their carrier and a link to its tracking page, and
   packages arriving today in Today.
 - **Health tracking**: log each medication dose and CGM sensor change
-  with one tap, and see doses a day, days of wear and when the next is
-  due.
+  with one tap, and see doses or amounts a day, days of wear and when
+  the next is due. On Android, a second home-screen widget logs one
+  without opening the app.
+- **Recurring tasks** that come back when you finish them, and **quick
+  add**: `Order diodes #tayda ^pedals !high fri 5pm`.
+- **Search and saved filters**: find tasks by words, tag, list, priority
+  and due date, and keep a search in the sidebar.
+- **Reminders**: a notification when a task is due, or a medication or
+  sensor is due again.
 - **Sync with a real merge**: edits on two devices combine field by field.
   When both change the same thing, the newer change wins and the other is
   set aside for you to look at.
@@ -42,11 +49,13 @@ through GitHub's API.
 4. [Eisenhower matrix](Eisenhower-Matrix)
 5. [Orders and packages](Orders-and-Packages)
 6. [Health](Health): medications and sensors
-7. [Sync and conflicts](Sync-and-Conflicts)
-8. [Command line](Command-Line): every `geas` command
-9. [The data repo](Data-Repo): the files, editing them by hand, settings
-10. [Troubleshooting](Troubleshooting)
-11. [Building from source](Building-from-Source)
+7. [Search and filters](Search-and-Filters)
+8. [Reminders](Reminders)
+9. [Sync and conflicts](Sync-and-Conflicts)
+10. [Command line](Command-Line): every `geas` command
+11. [The data repo](Data-Repo): the files, editing them by hand, settings
+12. [Troubleshooting](Troubleshooting)
+13. [Building from source](Building-from-Source)
 
 ## Downloads
 
@@ -54,6 +63,11 @@ Builds are on the [Releases page](https://github.com/drlholloway/geas/releases).
 Each release's notes are also in the
 [changelog](https://github.com/drlholloway/geas/blob/main/CHANGELOG.md).
 
+- **0.4.0** adds recurring tasks, quick add, search and saved filters,
+  reminders, dose amounts and a Health widget, and syncing on its own:
+  in the background on Android, and on a timer while Geas is open
+  everywhere. Update every device together: 0.3.0 ignores a task's
+  repeat, so a repeating task finished there doesn't come back.
 - **0.3.0** adds the Health view for medications and sensors, and
   recognizes international postal and YunExpress tracking numbers. Update
   every device before adding a `YT…` package: 0.2.0 can't read a task

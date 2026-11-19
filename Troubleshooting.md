@@ -35,6 +35,19 @@ Android disables an app's widgets after **Force stop** (in the app's
 settings) until you open the app again. Open Geas once and the widget comes
 back.
 
+## Reminders don't arrive
+
+- Check **Settings → Remind me** is on, on this device; it's set per
+  device.
+- Check the system lets Geas show notifications, and that Do Not Disturb
+  or a Focus isn't hiding them.
+- On Android they can be a few minutes late. If they never come, exempt
+  Geas from battery optimization in the phone's settings; some makers
+  stop background apps.
+- On Linux they show only while Geas is open.
+
+See [Reminders](Reminders).
+
 ## Linux: the token can't be stored
 
 Geas keeps the token in the Secret Service. Install libsecret and a

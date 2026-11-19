@@ -6,7 +6,17 @@
 - when it comes back to the foreground,
 - about 5 seconds after you change something (several quick edits go out
   as one commit), and
-- when you click **Sync now** at the foot of the sidebar.
+- when you click **Sync now** at the foot of the sidebar, and
+- on its own every 30 minutes while it's open.
+
+On **Android** it also syncs in the background while it's closed, about
+that often and whenever there's a network, so the home-screen widgets and
+your [reminders](Reminders) keep up with your other devices. Android
+chooses the exact moment and may put a sync off to save battery. On macOS
+and Linux, Geas syncs only while it's open.
+
+**Settings → Sync on its own** turns this off, or changes how often, from
+every 15 minutes to every 4 hours. The setting is per device.
 
 The CLI syncs before and after every command.
 

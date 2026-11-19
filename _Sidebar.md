@@ -6,6 +6,8 @@
 - [Eisenhower matrix](Eisenhower-Matrix)
 - [Orders and packages](Orders-and-Packages)
 - [Health](Health)
+- [Search and filters](Search-and-Filters)
+- [Reminders](Reminders)
 - [Sync and conflicts](Sync-and-Conflicts)
 - [Command line](Command-Line)
 - [The data repo](Data-Repo)

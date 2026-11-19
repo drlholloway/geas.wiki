@@ -25,6 +25,8 @@ id works.
 
 ```sh
 geas add "Order 1N914s" -l pedals -t tayda -t parts -d "fri 5pm" -p high
+geas add "Order 1N914s #tayda ^pedals !high fri 5pm"   # the same, typed
+geas add "Water the plants" -d today -r 2w             # comes back when done
 geas ls                     # open tasks: Overdue, Today, Upcoming, No date
 geas ls --today             # overdue and due today (--week, --overdue too)
 geas ls -l pedals -t tayda  # one list, one tag
@@ -40,10 +42,33 @@ geas rm S13H
   `17:00`, `5pm`, `5:30am`. A time alone means today.
 - **`-p` priority:** `high`, `medium`, `low`, `none`, or `h`, `m`, `l`,
   `n`.
+- **`-r` repeat:** `daily`, `weekdays`, `weekly`, `monthly`, `yearly`, or
+  a count and unit like `2w`, `10d` or `3m`. `geas done` says when the
+  next one is due, and `geas done --undo` removes it again. See
+  [Recurring tasks](Tasks-and-Lists#recurring-tasks).
+- **In the title:** `#tag`, `^list`, `!high` and a date at the end are
+  read out of it, as in the app's
+  [quick add](Tasks-and-Lists#quick-add). Options win over the title, and
+  tags from both are kept. `--plain` takes the title exactly as typed.
 - **`-t` tags:** repeat it, or separate with commas. A leading `#` is fine.
 - **`-l` list:** a list's id or name, in any case.
 - **`geas edit`** opens the Markdown file. If what you save doesn't parse,
   it offers to edit again.
+
+## Search and filters
+
+```sh
+geas find order "#tayda" due:week       # words, #tag, ^list, !high, due:, is:
+geas find "^pedals" is:done
+geas find --save "Tayda orders" "#tayda" order
+geas find -f "tayda orders"             # run a saved filter
+geas filters                            # saved filters, with counts
+geas filters rm tayda-orders
+```
+
+What a query can hold is in
+[Search and filters](Search-and-Filters#what-you-can-type). Quote words
+that start with `#` or `^`. `geas search` is the same command.
 
 ## Lists and tags
 
@@ -95,12 +120,13 @@ See [Orders and packages](Orders-and-Packages).
 ## Health
 
 ```sh
-geas health add Metformin --every 12h
+geas health add Metformin --every 12h --unit mg --dose 500
 geas health add "CGM sensor" --kind sensor --every 10d
 
 geas log metformin                     # log a dose now
 geas take met                          # the same; the start of a name is enough
 geas log met --at 8am                  # earlier today
+geas log met --amount 250              # not the usual dose
 geas log met --at "yesterday 9pm" --note "with dinner"
 geas log cgm --at "2026-11-04 09:05"
 geas log met --undo                    # remove the latest time
@@ -113,6 +139,9 @@ geas health rm metformin               # asks before deleting a log
 
 - **`--kind`:** `med` (the default) or `sensor`.
 - **`--every`:** how often it's due: `12h`, `10d` or `2w`.
+- **`--unit`** and **`--dose`:** what doses are measured in and the usual
+  amount. With a unit, `geas health` totals amounts per day, and
+  `--amount` on `geas log` logs a different one.
 - **`--at`:** a time today (`8am`, `08:15`), `yesterday` and a time, or
   `YYYY-MM-DD` and a time. A time that hasn't happened yet is refused.
 - Names match by id or name, ignoring case, or by how either starts if
