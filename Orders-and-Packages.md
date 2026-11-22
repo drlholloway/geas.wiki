@@ -30,6 +30,7 @@ page rather than looking packages up.
   | FedEx | 12 or 15 digits, or 22 starting 96 |
   | DHL | 10 digits, or `JJD…` |
   | GOFO | `YT` and 16 digits (YunExpress, which GOFO delivers in the US), or `GFUS…` and `CIUS…` |
+  | Amazon | `TBA` and 12 digits (`TBC` in Canada, `TBM` in Mexico) |
 
   Mail from another country's post is handed to USPS when it arrives,
   so those numbers open on USPS. A number Geas doesn't recognize is

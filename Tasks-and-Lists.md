@@ -11,6 +11,8 @@
   [Orders and packages](Orders-and-Packages) and [Health](Health).
 - **Search** and your saved **Filters:** see
   [Search and filters](Search-and-Filters).
+- **[Folders](Folders)**, if you've made any, each with the lists and
+  filters you've put in it.
 - **Lists** and **Tags**, each with its count of open tasks.
 
 On a phone (or a window narrower than 720 px) the sidebar is in the menu
@@ -116,6 +118,7 @@ one it added, as long as you haven't renamed or finished that one.
 
 - **Add:** the **+** beside *Lists* in the sidebar. Give it a name and
   pick a color.
+- **Move to folder:** in the list's ⋮ menu; see [Folders](Folders).
 - **Edit or delete:** open the list and use the ⋮ menu at the top right.
   Deleting moves its tasks to the Inbox. The Inbox can be renamed or
   recolored but not deleted.

@@ -8,6 +8,7 @@ geas-data/
   geas.yaml                 format: 1
   lists/<id>.yaml           a list: id, name, color, order
   filters/<id>.yaml         a saved search: id, name, query, order
+  folders/<id>.yaml         a folder: id, name, order
   tasks/<id>.md             open and recently completed tasks
   archive/<yyyy>/<id>.md    tasks completed more than 30 days ago
   trackers/<id>.md          a medication or sensor, and every time it was logged
@@ -34,7 +35,8 @@ order:                         # optional
   status: shipped              # ordered | shipped | out-for-delivery |
                                # delivered | problem | returned
   packages:
-    - carrier: usps            # usps | ups | fedex | dhl | gofo | other
+    - carrier: usps            # usps | ups | fedex | dhl | gofo |
+                               # amazon | other
       tracking: "9400111899223397846185"
       eta: 2026-11-14
 ---
@@ -71,6 +73,19 @@ device's time zone. Lines that aren't entries are kept as they are.
 
 With a `unit`, a first word that is a number followed by that unit
 (`500mg`, no space) is the entry's amount; the rest is the note.
+
+## Folders
+
+A [folder](Folders) is a small file, `folders/<id>.yaml`, with an `id`, a
+`name` and an `order`. What's in it is recorded on each member: a list
+file, a filter file or a tracker's frontmatter has an optional line
+
+```yaml
+folder: diabetes
+```
+
+naming the folder's id. Remove the line to take it out. A `folder` that
+names a folder that doesn't exist is treated as no folder.
 
 ## Editing by hand
 

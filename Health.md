@@ -81,7 +81,9 @@ Tap a card to open it.
 
 ## Reordering
 
-Drag a card by the handle on its left edge to move it. The order syncs to
+Drag a card by the handle on its left edge to move it. Trackers you've
+put in a [folder](Folders) are grouped under its name, and a card moves
+within its own folder. The order syncs to
 your other devices. The handle appears once you track two things.
 
 <img src="images/phone-health.png" alt="The Health view on a phone" width="260">

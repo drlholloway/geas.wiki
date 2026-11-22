@@ -55,6 +55,21 @@ geas rm S13H
 - **`geas edit`** opens the Markdown file. If what you save doesn't parse,
   it offers to edit again.
 
+## Folders
+
+```sh
+geas folders                        # each folder and what's in it
+geas folders add Diabetes
+geas folders put diabetes errands refills tracker:insulin
+geas folders take refills           # back to no folder
+geas folders rename diabetes Health
+geas folders rm health              # what was in it stays
+```
+
+`put` and `take` name lists, filters and trackers by id or name. If two
+kinds share a name, say which: `list:metformin` or `tracker:metformin`.
+See [Folders](Folders).
+
 ## Search and filters
 
 ```sh
@@ -111,7 +126,7 @@ geas orders --all                      # delivered and returned too
 - **Package status:** `in-transit`, `out-for-delivery`, `delivered`,
   `problem`, `returned`.
 - **Carrier:** detected from the number; override with `usps`, `ups`,
-  `fedex`, `dhl`, `gofo` or `other`.
+  `fedex`, `dhl`, `gofo`, `amazon` or `other`.
 - `geas track` starts an order if the task has none; the first package
   marks an order at *ordered* as *shipped*.
 

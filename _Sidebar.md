@@ -6,6 +6,7 @@
 - [Eisenhower matrix](Eisenhower-Matrix)
 - [Orders and packages](Orders-and-Packages)
 - [Health](Health)
+- [Folders](Folders)
 - [Search and filters](Search-and-Filters)
 - [Reminders](Reminders)
 - [Sync and conflicts](Sync-and-Conflicts)

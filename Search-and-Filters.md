@@ -43,7 +43,7 @@ sidebar with a count of what it matches.
 
 Open a filter to see its tasks. To change it, edit the query in its
 search field and choose **Update filter**. Its ⋮ menu renames or deletes
-it.
+it, or moves it into a [folder](Folders).
 
 Filters are stored in your data repo, so they sync like everything else.
 
