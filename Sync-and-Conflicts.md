@@ -9,14 +9,25 @@
 - when you click **Sync now** at the foot of the sidebar, and
 - on its own every 30 minutes while it's open.
 
-On **Android** it also syncs in the background while it's closed, about
-that often and whenever there's a network, so the home-screen widgets and
-your [reminders](Reminders) keep up with your other devices. Android
-chooses the exact moment and may put a sync off to save battery. On macOS
-and Linux, Geas syncs only while it's open.
+It also syncs **while it's closed**, about that often, so your
+[reminders](Reminders) and the home-screen widgets keep up with your
+other devices:
 
-**Settings → Sync on its own** turns this off, or changes how often, from
-every 15 minutes to every 4 hours. The setting is per device.
+- **Android:** whenever there's a network. Android chooses the exact
+  moment and may put a sync off to save battery.
+- **macOS** (13 or later): macOS starts Geas briefly, with no window,
+  every 15 minutes, and Geas syncs if your interval has passed. It's
+  listed under **Login Items & Extensions** in System Settings, where it
+  can also be turned off.
+- **Linux:** a systemd user timer, `geas-sync.timer`, starts Geas briefly
+  with no window. It runs while you're logged in to your desktop.
+
+**Settings → Sync on its own** turns all of this off, or changes how
+often, from every 15 minutes to every 4 hours. The setting is per device.
+
+On macOS, after installing a new version of Geas you may be asked once to
+let it use its token from the Keychain. Choose **Always Allow**; until you
+do, the syncs in the background can't run.
 
 The CLI syncs before and after every command.
 

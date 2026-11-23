@@ -33,11 +33,12 @@ through GitHub's API.
   without opening the app.
 - **Recurring tasks** that come back when you finish them, and **quick
   add**: `Order diodes #tayda ^pedals !high fri 5pm`.
-- **Folders** that group lists, saved filters and Health trackers.
+- **Folders** that group lists, saved filters and Health trackers, and
+  can go inside each other.
 - **Search and saved filters**: find tasks by words, tag, list, priority
   and due date, and keep a search in the sidebar.
 - **Reminders**: a notification when a task is due, or a medication or
-  sensor is due again.
+  sensor is due again. Tap one and it clears on your other devices too.
 - **Sync with a real merge**: edits on two devices combine field by field.
   When both change the same thing, the newer change wins and the other is
   set aside for you to look at.
@@ -65,6 +66,10 @@ Builds are on the [Releases page](https://github.com/drlholloway/geas/releases).
 Each release's notes are also in the
 [changelog](https://github.com/drlholloway/geas/blob/main/CHANGELOG.md).
 
+- **0.6.0** adds lists sorted by hand, folders inside folders, syncing
+  while closed on macOS and Linux, a time of your choosing for reminders,
+  and reminders that clear on every device when you tap one. Update
+  every device together.
 - **0.5.0** adds folders that group lists, saved filters and Health
   trackers, and recognizes Amazon tracking numbers. Update every device
   together: 0.4.0 ignores folders and can't read a task with an Amazon

@@ -114,6 +114,23 @@ unticked.
 **Changed your mind?** Untick the finished one and Geas removes the next
 one it added, as long as you haven't renamed or finished that one.
 
+## Sorting a list by hand
+
+A list normally groups its tasks by due date. To put them in your own
+order, open the list's ⋮ menu and choose **Sort by hand**. The list
+becomes one flat list; drag a task by the handle on its left to move it.
+
+- New tasks go on top.
+- Tasks that were in the list before you switched start out below, in
+  their due-date order, until you move them.
+- **Sort by due date** in the same menu switches back. Your order is kept
+  for the next time.
+- The order syncs to your other devices. Moving one task usually changes
+  only that task's file.
+
+Only lists can be sorted by hand; Today, Next 7 days and tags stay in
+due-date order.
+
 ## Lists
 
 - **Add:** the **+** beside *Lists* in the sidebar. Give it a name and

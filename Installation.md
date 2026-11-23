@@ -45,7 +45,7 @@ There's a single binary for each platform: `geas-cli-macos-arm64-<version>`
 and `geas-cli-linux-x64-<version>`.
 
 ```sh
-mv geas-cli-macos-arm64-0.5.0 ~/.local/bin/geas   # anywhere on your PATH
+mv geas-cli-macos-arm64-0.6.0 ~/.local/bin/geas   # anywhere on your PATH
 chmod +x ~/.local/bin/geas
 geas setup
 ```

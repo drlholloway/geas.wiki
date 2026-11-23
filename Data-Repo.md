@@ -6,9 +6,12 @@ search, back up or edit them with anything.
 ```
 geas-data/
   geas.yaml                 format: 1
-  lists/<id>.yaml           a list: id, name, color, order
+  dismissed.yaml            reminders dismissed on any device
+  lists/<id>.yaml           a list: id, name, color, order, and
+                            sort: manual if you order it by hand
   filters/<id>.yaml         a saved search: id, name, query, order
-  folders/<id>.yaml         a folder: id, name, order
+  folders/<id>.yaml         a folder: id, name, order, and parent if
+                            it's inside another folder
   tasks/<id>.md             open and recently completed tasks
   archive/<yyyy>/<id>.md    tasks completed more than 30 days ago
   trackers/<id>.md          a medication or sensor, and every time it was logged
@@ -26,6 +29,8 @@ due: 2026-11-12                # or 2026-11-12T09:00-06:00 with a time
 priority: high                 # none | low | medium | high
 repeat: weekly                 # optional: daily | weekdays | weekly |
                                # monthly | yearly | 2w, 10d, 3m...
+position: 2048                 # optional: its place in a list sorted by
+                               # hand, lowest first
 created: 2026-11-08T23:41:02Z
 updated: 2026-11-08T23:41:02Z
 completed: null
@@ -86,6 +91,10 @@ folder: diabetes
 
 naming the folder's id. Remove the line to take it out. A `folder` that
 names a folder that doesn't exist is treated as no folder.
+
+A folder inside another has `parent: <id>` in its own file. A `parent`
+that doesn't exist, or that would put two folders inside each other,
+leaves the folder at the top level.
 
 ## Editing by hand
 

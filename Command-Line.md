@@ -35,6 +35,7 @@ geas show S13H
 geas done S13H 7KQ2         # --undo to reopen
 geas edit S13H              # the task file in $VISUAL or $EDITOR
 geas rm S13H
+geas move S13H 1            # to the top of a list sorted by hand
 ```
 
 - **`-d` due dates:** `today`, `tomorrow` (or `tom`), a weekday (`fri` is
@@ -52,6 +53,9 @@ geas rm S13H
   tags from both are kept. `--plain` takes the title exactly as typed.
 - **`-t` tags:** repeat it, or separate with commas. A leading `#` is fine.
 - **`-l` list:** a list's id or name, in any case.
+- **`geas move`** places a task in a list
+  [sorted by hand](Tasks-and-Lists#sorting-a-list-by-hand); `geas ls -l
+  <list>` then shows that order.
 - **`geas edit`** opens the Markdown file. If what you save doesn't parse,
   it offers to edit again.
 
@@ -63,6 +67,9 @@ geas folders add Diabetes
 geas folders put diabetes errands refills tracker:insulin
 geas folders take refills           # back to no folder
 geas folders rename diabetes Health
+geas folders nest diabetes medical  # put one folder inside another
+geas folders unnest diabetes        # back to the top level
+geas folders move medical 1         # first among its neighbors
 geas folders rm health              # what was in it stays
 ```
 
@@ -91,6 +98,7 @@ that start with `#` or `^`. `geas search` is the same command.
 geas lists                          # lists with their open-task counts
 geas lists add Bass builds --color "#7E57C2"
 geas lists rename bass-builds Bass
+geas lists sort bass manual         # your order; `due` switches back
 geas lists rm bass-builds           # its tasks move to the Inbox
 geas tags                           # tags on open tasks, with counts
 ```

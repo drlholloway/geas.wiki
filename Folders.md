@@ -27,25 +27,44 @@ Pick a folder, or **No folder** to take it out again.
 
 <img src="images/move-to-folder.png" alt="The Move to folder dialog listing Workbench and Diabetes, then New folder and No folder" width="800">
 
-A thing is in one folder at a time, and folders don't go inside other
-folders. The Inbox and tags can't be put in a folder.
+A thing is in one folder at a time. The Inbox and tags can't be put in a
+folder.
+
+## Folders inside folders
+
+A folder can go inside another: choose **Move into folder** from the ⋮
+beside its name in the sidebar and pick the folder it belongs in, or
+**Top level** to bring it back out. A folder can't go inside itself or
+anything inside it.
+
+In the sidebar, a folder's contents are indented under it, and closing a
+folder hides everything inside. In Health, a nested folder's heading shows
+the whole path, like *Medical / Diabetes*.
 
 ## Where folders show
 
 - **In the sidebar,** each folder is a section with its lists and filters.
-  Click the folder's name to collapse or open it. If it holds Health
+  Click the folder's name to collapse or open it; Geas remembers which
+  are closed on this device. If it holds Health
   trackers, a line like *2 in Health* takes you there.
 - **In Health,** trackers are grouped under their folder's name, after
   the ones in no folder. Dragging a card reorders it within its folder.
 - Lists and filters in no folder stay under **Lists** and **Filters**, as
   before.
 
+## Reordering folders
+
+Choose **Reorder folders** from a folder's ⋮ menu. It lists that folder
+and the ones beside it at the same level; drag them into order by the
+handle on the right, then **Done**.
+
 ## Renaming and deleting
 
 The ⋮ beside a folder's name in the sidebar renames or deletes it.
 
-**Deleting a folder doesn't delete what's in it.** Its lists, filters and
-trackers go back to being in no folder.
+**Deleting a folder doesn't delete what's in it.** Its lists, filters,
+trackers and any folders inside it move up one level: into the folder it
+was in, or to no folder if it was at the top.
 
 ## Sync
 
@@ -61,6 +80,9 @@ geas folders add Diabetes
 geas folders put diabetes errands refills tracker:insulin
 geas folders take refills           # back to no folder
 geas folders rename diabetes Health
+geas folders nest diabetes medical    # put one folder inside another
+geas folders unnest diabetes          # back to the top level
+geas folders move medical 1           # first among its neighbors
 geas folders rm health              # what was in it stays
 ```
 

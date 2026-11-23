@@ -44,7 +44,8 @@ back.
 - On Android they can be a few minutes late. If they never come, exempt
   Geas from battery optimization in the phone's settings; some makers
   stop background apps.
-- On Linux they show only while Geas is open.
+- On Linux they need systemd and a desktop session you're logged in to;
+  otherwise they show only while Geas is open.
 
 See [Reminders](Reminders).
 
