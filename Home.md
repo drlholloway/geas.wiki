@@ -31,6 +31,9 @@ through GitHub's API.
   with one tap, and see doses or amounts a day, days of wear and when
   the next is due. On Android, a second home-screen widget logs one
   without opening the app.
+- **A food log and an exercise log** in Health: what you ate with its
+  calories, carbs, protein and fat against daily targets, and activities
+  and strength sets with each day's totals.
 - **Recurring tasks** that come back when you finish them, and **quick
   add**: `Order diodes #tayda ^pedals !high fri 5pm`.
 - **Folders** that group lists, saved filters and Health trackers, and
@@ -50,7 +53,7 @@ through GitHub's API.
 3. [Tasks and lists](Tasks-and-Lists): adding, editing, lists and tags
 4. [Eisenhower matrix](Eisenhower-Matrix)
 5. [Orders and packages](Orders-and-Packages)
-6. [Health](Health): medications and sensors
+6. [Health](Health): medications, sensors, food and exercise
 7. [Folders](Folders)
 8. [Search and filters](Search-and-Filters)
 9. [Reminders](Reminders)
@@ -66,6 +69,10 @@ Builds are on the [Releases page](https://github.com/drlholloway/geas/releases).
 Each release's notes are also in the
 [changelog](https://github.com/drlholloway/geas/blob/main/CHANGELOG.md).
 
+- **0.7.0** adds a food log with daily targets and an exercise log to
+  Health, and opens YunExpress `YT…` tracking numbers on yuntrack.com.
+  Update every device before starting a food or exercise log: 0.6.0
+  shows one as a medication.
 - **0.6.0** adds lists sorted by hand, folders inside folders, syncing
   while closed on macOS and Linux, a time of your choosing for reminders,
   and reminders that clear on every device when you tap one. Update

@@ -53,14 +53,15 @@ Notes go here as Markdown.
 
 ## A tracker file
 
-Each medication or sensor in [Health](Health) is one file: its settings,
+Each medication, sensor, food log or exercise log in [Health](Health) is
+one file: its settings,
 then a list item for every time it was logged.
 
 ```markdown
 ---
 id: cgm-sensor
 name: CGM sensor
-kind: sensor                   # med | sensor
+kind: sensor                   # med | sensor | food | exercise
 every: 10d                     # optional: 12h, 10d, 2w
 order: 2                       # position in the Health view
 unit: mg                       # optional: what doses are measured in
@@ -78,6 +79,48 @@ device's time zone. Lines that aren't entries are kept as they are.
 
 With a `unit`, a first word that is a number followed by that unit
 (`500mg`, no space) is the entry's amount; the rest is the note.
+
+A [food log](Health#food-log) has `kind: food`. Each entry's numbers are
+its first words, then what was eaten:
+
+```markdown
+---
+id: food
+name: Food
+kind: food
+target: 2000kcal 250c 120p 70f # optional: daily targets
+order: 3
+---
+- 2026-12-22T08:02:11-06:00 300kcal 54c 10p 5f Oatmeal with berries
+- 2026-12-22T12:30:00-06:00 350kcal 25p Salad
+- 2026-12-22T15:00:00-06:00 Coffee
+```
+
+`kcal` (or `cal`) is calories, and `c`, `p` and `f` are grams of carbs,
+protein and fat. Each is optional and they can come in any order, but
+only the words before the name count. `target` is written the same way.
+
+An [exercise log](Health#exercise-log) has `kind: exercise`, and its
+`unit` is what weights are in (`lb` or `kg`):
+
+```markdown
+---
+id: gym
+name: Gym
+kind: exercise
+every: 2d                      # optional
+unit: lb
+order: 4
+---
+- 2026-12-22T07:00:00-06:00 30min Walk
+- 2026-12-22T18:00:00-06:00 Squat 5@135 3x5@225 felt strong
+- 2026-12-22T18:20:00-06:00 Pull-up 3x8
+```
+
+A first word like `30min` is how long it took. The name runs up to the
+first set. A set is `reps@weight`, or `sets x reps` with or without a
+weight; a bare number is part of the name. Anything after the sets is a
+note.
 
 ## Folders
 

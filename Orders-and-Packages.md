@@ -33,7 +33,8 @@ page rather than looking packages up.
   | Amazon | `TBA` and 12 digits (`TBC` in Canada, `TBM` in Mexico) |
 
   Mail from another country's post is handed to USPS when it arrives,
-  so those numbers open on USPS. A number Geas doesn't recognize is
+  so those numbers open on USPS. YunExpress `YT…` numbers are listed as
+  GOFO but open on YunExpress's own tracking site, yuntrack.com. A number Geas doesn't recognize is
   kept as *Other*, with no tracking link.
 
   Adding the first package to an order at *Ordered* marks it *Shipped*.

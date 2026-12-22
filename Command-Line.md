@@ -160,7 +160,33 @@ geas health move cgm 1                 # put it first
 geas health rm metformin               # asks before deleting a log
 ```
 
-- **`--kind`:** `med` (the default) or `sensor`.
+A food log and an exercise log:
+
+```sh
+geas health add Food --kind food
+geas log food Oatmeal with berries --kcal 300 --carbs 54 --protein 10 --fat 5
+geas log food 350kcal 25p Salad        # the numbers as written in the file
+geas log food Pizza --kcal 900 --at "yesterday 7pm"
+geas health target food --kcal 2000 --protein 120   # daily targets; 0 takes one away
+geas health target food                # show them
+
+geas health add Gym --kind exercise --every 2d       # --unit kg for kilograms
+geas log gym 30min Walk
+geas log gym Row --min 10
+geas log gym Squat 5@135 3x5@225 --note "felt strong"
+
+geas health show food                  # a day at a time, each with its total
+```
+
+- **`--kind`:** `med` (the default), `sensor`, `food` or `exercise`.
+- **Food:** after the log's name comes what you ate. `--kcal`, `--carbs`,
+  `--protein` and `--fat` are each optional.
+- **Exercise:** after the log's name comes the exercise, then any sets.
+  A set is `reps@weight`, or `sets x reps` with or without a weight:
+  `5@135`, `3x5@225`, `3x8`. A first word like `30min`, or `--min`, is how
+  long it took.
+- **Targets:** a day past its calorie, carb or fat target is marked
+  `(over on carbs)`.
 - **`--every`:** how often it's due: `12h`, `10d` or `2w`.
 - **`--unit`** and **`--dose`:** what doses are measured in and the usual
   amount. With a unit, `geas health` totals amounts per day, and
